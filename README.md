@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/HimanshuKumarRout/DSA/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/HimanshuKumarRout/DSA/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/HimanshuKumarRout/DSA/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/HimanshuKumarRout/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/HimanshuKumarRout/DSA/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/HimanshuKumarRout/DSA/tree/master/0031-next-permutation) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/HimanshuKumarRout/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0014-longest-common-prefix](https://github.com/HimanshuKumarRout/DSA/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/HimanshuKumarRout/DSA/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/HimanshuKumarRout/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/HimanshuKumarRout/DSA/tree/master/0242-valid-anagram) |
@@ -186,4 +188,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/HimanshuKumarRout/DSA/tree/master/1910-remove-all-occurrences-of-a-substring) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/HimanshuKumarRout/DSA/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
